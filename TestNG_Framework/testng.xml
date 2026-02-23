@@ -1,0 +1,15 @@
+
+<suite name="Jhan">
+  <test thread-count="5" name="HTMLReport1">
+    <classes>
+      <class name="testCases.FirstTestNG"/>
+      
+    </classes>
+  </test> <!-- HTMLReport1 -->
+  <test thread-count="5" name="HTMLReport2">
+    <classes>
+      
+      <class name="testCases.SecondTestNG"/>
+    </classes>
+  </test> <!-- HTMLReport1 -->
+</suite> <!-- Jhan -->
